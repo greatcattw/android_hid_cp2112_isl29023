@@ -1,5 +1,8 @@
-# cp2112 with isl29023
+# In progress
+# cp2112 with sht20 溫濕度計
 
+
+# cp2112 with isl29023 照度計
 ## hw
 as picture
 <br>
