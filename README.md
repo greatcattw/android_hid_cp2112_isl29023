@@ -4,7 +4,7 @@
 
 # cp2112 with isl29023 照度計
 ## hw
-as picture
+Device 7-bit address is 0x44
 <br>
 ![pic](pic/hw.jpg)<br>
 <br>
