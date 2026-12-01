@@ -1,10 +1,9 @@
-
+# cp2112 with isl29023
 
 ## hw
-cp2112 with isl29023
+as picture
 <br>
-![pic](pic/hw.jpg)
-<br>
+![pic](pic/hw.jpg)<br>
 <br>
 
 ## apk
